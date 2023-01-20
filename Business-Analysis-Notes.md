@@ -5,6 +5,7 @@ A BRS is a set of requirements that relates to the business's side of the projec
 
 ## SWEBOk wiki Business or Mission Analysis
 Link to Reading: https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis
+
 Requirements take into account the following viewpoints:
 * Business
 * User
