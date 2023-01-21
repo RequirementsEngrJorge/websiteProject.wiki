@@ -150,3 +150,70 @@ Key responsibilities:
 * Choose the most appropriate type of business analysis deliverables
 * Define the specific list of business analysis deliverables and identify the stakeholders that will be part or creation and validation of deliverables
 * Identify the timelines for completing the business analysis deliverables
+
+## "Software Requirements" Ch. 4 The business analyst
+Reading: Software Requirements 3rd Edition, Karl Wiegers & Joy Beatty, Microsoft Press, 2013
+
+Essential skills to have:
+
+One essential skill to have is to be a good listener, it is important to maintain focus and to able to read between the lines in order to fully understand what is meant when communicating with the stakeholders.
+
+It is also essential to have good interviewing and questioning skills, the reason why is because asking the right questions will get you more clear responses and will get the answers and details that are important in the development of the project.
+
+System thinking skills are also essential as it is important to be able to determine if a requirement could affect other parts of the system in ways that are not completely obvious.
+
+Good Leadership and facilitation skills are also necessary, being skilled in these two areas will lead to higher productivity since being able to steer the group in the right direction and get them to all focus on the topic is always a good thing.
+
+Business analysts that come from different jobs or backgrounds will also have their own weaknesses related to their old job, it is important that these weaknesses are recognized so they can be worked upon, since if left alone could negatively impact decision making and could lead to poor communication between teams.
+
+Suggestions for BA:
+* Define a flexible requirements process and adapt as the project warrants.
+* Ensure that requirements documentation is at the right level.
+* Determine the best approach to document the backlog.
+* Apply leadership and facilitation skills so the stakeholders are actively communicating.
+* Validate that customer needs are represented in the backlog.
+* Work with clients when they want to change the requirements and help determine what effects the changes will have on the system.
+
+## "Software Requirements" Ch. 5 Establishing the business requirements
+Reading: Software Requirements 3rd Edition, Karl Wiegers & Joy Beatty, Microsoft Press, 2013
+
+Vision Statement template:
+* For[target customer]
+* Who[statement of the need or opportunity
+* The[product name]
+* Is[product category]
+* That[major capabilities, key benefit, compelling reason to buy or use]
+* Unlike[primary competitive alternative, current system, current business process]
+* Our Product[statement of primary differentiation and advantages of new product]
+
+Scope is usually defined in terms of features.
+
+Stakeholders are the people, groups, or organizations that are actively involved in a project, are affected by its outcome, or are able to influence its outcome.
+
+How stakeholder value can be defined:
+
+* Improved productivity 
+* Reduced rework and waste
+* Cost savings
+* Streamlined business processes
+* Automation of previously manual tasks
+* Ability to perform entirely new tasks
+* Compliance with pertinent standards or regulations
+* Improved usability compared to current products
+
+Stakeholders must agree on priorities. 
+
+Constraint-A limiting factor within which a project manager must operate
+Driver-A significant success objective with limited flexibility or adjustment
+Degree of Freedom-A factor that the project manager has latitude to adjust and balance against the other dimensions
+
+A context diagram visually shows the boundary between the system being developed and everything else that is around it. It also identifies the external entities that interact with the system and the data, control, and material flows between the external entities and the system.
+
+An ecosystem map represents scope by showing all the systems that interconnect and that therefore might need to be modified to accommodate your new system.
+
+A feature tree is visual depiction of the product's features organized in logical groups, hierarchically subdividing each feature into further levels of detail.
+
+# My Business Analysis
+In preparation for the BRS I read and took notes on the reading materials that can be seen above, I also interviewed the business owner and inquired about what some of the needs were for the business.
+
+In terms of my ability to research topics and collect information I would consider myself to be proficient. I am typically good at identifying necessary information as well as using the right phrases in search engines to efficiently get specific answers. I can also tell when a source is reliable or is simply spreading misinformation. When it comes to applying new knowledge I would describe myself as a quick learner, I can understand and use newly presented concepts fairly quickly.
