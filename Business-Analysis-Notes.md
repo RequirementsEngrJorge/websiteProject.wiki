@@ -92,3 +92,61 @@ The following is an example or template for the BRS
 7. Project constraints
 8. Appendix
 > 8.1 Acronyms and abbreviations
+
+## 29148-2018 9.3 Business requirements specification (BRS) content
+Link to Reading: https://ieeexplore.ieee.org/document/8559686/metrics#metrics
+
+BRS overview defines the normative content of the business requirements specification.
+Business purpose describes the reason for the why the organizations is choosing to change their current business.
+
+Business Scope:
+* Identify the business domain by name
+* Defining the rang of business activities included in the business domain concerned
+* Describing the scope of the system being developed or changed
+
+Business Overview-describe major internal divisions and external entities of the business domain and how they're interrelated
+
+Project portfolio-when multiple system projects are running or planned to pursue the same business goal, the priority, relative positioning and possible constraints come from the portfolio management strategy.
+
+Long term system plan-when common system infrastructure or architecture has been decided or planned, it should be described as constraints on possible design decisions.
+
+database configuration-an organization level database configuration plan and possible constraints on availability and accessibility of organization global data should be specified.
+
+The information that should be included in a high level operational concept:
+* operational policies and constraints
+* description of the proposed system
+* modes of system operation
+* user classes and other involved personnel
+* support environment
+ 
+## The Business Analysis Process: 8 Steps to Being an Effective Business Analyst
+Link to Reading: https://www.bridging-the-gap.com/business-analysis-process/
+
+Step 1-Get Oriented
+
+Key responsibilities:
+* Clarify your role and create deliverables that meet stakeholder's needs
+* Consult the primary stakeholders to define the business objectives and scope
+* Understand project history to avoid redoing work that has already been done
+* Understand the existing systems to have a better idea of what needs to change
+
+Step 2-Discover the Primary Business Objectives
+
+Key responsibilities:
+* Discover expectations of the primary stakeholders
+* Ensure that both sides of the project have the same expectations so there are no conflicts
+* Ensure that the project team is well aware of the business objectives
+
+Step 3-Define Scope
+
+Key responsibilities:
+* Define a solution approach to determine the nature and extent of the technology and business process changes
+* Draft a scope statement and review with key business and tech stakeholders
+* Confirm the business case to ensure it still makes sense for organization to invest
+
+Step 4-Formulate Your Business Analysis Plan
+
+Key responsibilities:
+* Choose the most appropriate type of business analysis deliverables
+* Define the specific list of business analysis deliverables and identify the stakeholders that will be part or creation and validation of deliverables
+* Identify the timelines for completing the business analysis deliverables
