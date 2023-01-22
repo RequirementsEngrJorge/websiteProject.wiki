@@ -217,3 +217,6 @@ A feature tree is visual depiction of the product's features organized in logica
 In preparation for the BRS I read and took notes on the reading materials that can be seen above, I also interviewed the business owner and inquired about what some of the needs were for the business.
 
 In terms of my ability to research topics and collect information I would consider myself to be proficient. I am typically good at identifying necessary information as well as using the right phrases in search engines to efficiently get specific answers. I can also tell when a source is reliable or is simply spreading misinformation. When it comes to applying new knowledge I would describe myself as a quick learner, I can understand and use newly presented concepts fairly quickly.
+
+
+Link to Business Analysis Page: https://github.com/RequirementsEngrJorge/websiteProject/blob/main/BusinessAnalysis.md
