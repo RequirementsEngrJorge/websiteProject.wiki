@@ -18,3 +18,13 @@ There are characteristics that requirements must have. They must be necessary, m
 
 ## Requirements language criteria
 Summary of 29148-2018 5.2.7:
+
+Requirements should focus describing what is need in the product not how it is going be designed or delivered. Requirements should also avoid vague and general terms such as superlatives, open ended terms, and loop holes. This is because it makes it difficult to verify whether the requirement was met and it could lead to multiple interpretations of the requirement.
+
+## Requirements attributes
+Summary of 29148-2018 5.2.8:
+
+Some attributes that are important to have in a requirement include the following:
+Every requirement should have a unique number or name in order to identify it. Requirements should also have a version number because it is important to use the most up to date version when referencing it. Requirements should also have an owner who is able to approve changes and reports the status of it. It is also important to assign a priority value or label to requirements as decided by the stakeholders. Each requirement should also have a risk value assigned to them. Every requirement should also include a rationale explaining the reason why the requirement is established. Requirements should also included an assumed difficulty. Requirements should also be assigned a type to identify the intent or properties of the requirement.
+
+There are many different types that can be assigned to a requirement. Functional requirements describe a functionality that a product will be able to perform. Interface requirements describe how the system will interact with external and internal systems. Process requirements describe the implementation of the system and what they must follow in accordance to laws or contracts. Non-Functional requirements describe the qualities of the system and how well the system execute them. Usability requirements are for meeting the users needs through design. Human factors requirements describe characteristics for the interactions that involves humans that will use the product.
