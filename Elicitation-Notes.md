@@ -8,7 +8,7 @@ List of Elicitation Techniques:
 * User Stories - These are descriptions of functions that a user would want to see implemented in the product. 
 
 ## Examples of Stakeholders
-List of typical stakeholders:
+List of Typical Stakeholders:
 * Users - Users are the group of people that will end up using the product when it is released, and there can be multiple types of users for one product.
 * Customers - Customers can either be people that commission the software to be made, or it could the people that will buy and use the software product.
 * Market Analysts - Marketing people that will act as customers for software that is a mass-market product.
@@ -21,10 +21,12 @@ Software stakeholders can be identified by looking at which groups or individual
 Another way to find the stakeholders would be to see if the type of software product being developed, or if the business the software is being developed for, has to abide by any type of regulations, if so the regulating authority would also be a stakeholder in the software product.
 
 ## Sources
-List or sources:
+List of Sources:
 * Goals - Goals are the main objective of a software product, these goals are typically kept somewhat vague and can be assessed for their feasibility.
 * Domain Knowledge - This is essentially having background knowledge on the systems or concepts that are involved in the creation of a particular software product.
 * Stakeholders - Stakeholders will have requirements of what they want the product to do and how they want it to be presented, so it is important to manage their requirements between each group of stakeholders so that the product satisfies as many people as possible.
 * Business Rules - These are constraints on the business and its policies and they can have an affect as to what the software is allowed to do.
 * The Operational Environment - The operational environment includes things such as real world constraints on the product and how it will affect the requirements.
 * The Organizational Environment - This pertains to how the software will work within the organization that uses the software and how different aspects of it will affect how the software will work.
+
+User Characteristics Page: https://github.com/RequirementsEngrJorge/websiteProject/wiki/User-Characteristics
