@@ -308,6 +308,8 @@ Users will be able to report bugs by clicking on the "Report Bugs" button at the
 
 ## 3.8 Supporting Information
 
+One of the main problems that this product is attempting to solve is the inconvenience of not having a place to find information about the business on the users own time, typically a user would need to call the business and ask questions in order to get information, this could be unreliable if the business is busy or if it is past working hours for the business, but with a website in place the user would be able to find information whenever they have the time to do so.
+
 # 4. Validation
 The requirements review was done by myself, the product owner, and two employees of the company, one with the perspective of a regular employee and the other with the perspective of a user. The review consisted of me reading the individual requirements and then explaining what is meant by the requirement, then the other members of the group depending on their role would provide feedback about whether the requirement accurately represents what they want the system to do, then if anyone had ideas for improvement, they would share them. This would continue until all the requirements were revised and validated. The same group was then shown the prototype of the product to confirm if their expectations were met for the content that was displayed and format that it was presented in. The prototype was then tested for usability, each validation member clicked through the prototype to see if they could reach every page on the site, then they rated it based on how easy the process was.
 
