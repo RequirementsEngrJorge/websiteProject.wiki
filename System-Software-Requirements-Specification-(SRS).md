@@ -48,22 +48,25 @@ Guidance:
 Bourque, P., &amp; Fairley, R. E. (2014). Swebok: Guide to the software engineering body of knowledge (3rd Edition). IEEE 
 Computer Society.
 
+
+"ISO/IEC/IEEE International Standard - Systems and software engineering -- Life cycle processes -- Requirements engineering," in ISO/IEC/IEEE 29148:2018(E) , vol., no., pp.1-104, 30 Nov. 2018, doi: 10.1109/IEEESTD.2018.8559686.
+
 # 3. Requirements
 1. Multiple languages available
 
-In order to ensure that the website is accessible to as many people as possible, the business shall provide an option to change the language displayed on the site so that customers that do not speak English can also use the site without confusion.
+In order to ensure that the website is accessible to as many people as possible, the business shall provide an option to change the language displayed on the site so that customers that do not speak English can also use the site without confusion. (Business Requirement)
 
 2. Colorblind Support
 
-In order to aid customers who are colorblind, the business will provide different color schemes for use on the website so they have an easier time navigating the site.
+In order to aid customers who are colorblind, the business will provide different color schemes for use on the website so they have an easier time navigating the site.(Business Requirement)
 
 3. Platform Accessibility
 
-In order to ensure that the website is accessible to as many people as possible, the business must make the website accessible on both PC/Mac and on mobile devices as well.
+In order to ensure that the website is accessible to as many people as possible, the business must make the website accessible on both PC/Mac and on mobile devices as well.(Business Requirement)
 
 4. Advertisements
 
-In order to ensure that customers are safely browsing the site, the business must not add an excessive amount of advertisements on the site.
+In order to ensure that customers are safely browsing the site, the business must not add an excessive amount of advertisements on the site.(Business Requirement)
 
 5. Dropdown menu on home page
 
@@ -217,6 +220,9 @@ The website shall update the calendar on the scheduling page to list a date and 
 19. Expand picture size
 
 The website shall expand the size of an image when it is clicked on by a user. (Priority: Low) (Functional Requirement)
+
+
+Use Cases:
 
 1. Scheduling an Appointment for an Estimate Through the Website 
 
